@@ -2,5 +2,5 @@
 
 **Changes**:
 
-- Wolf anger NBT change: `AngerTime` -> `anger_end_time`
+- Wolf and bee anger NBT change: `AngerTime` -> `anger_end_time`
 - New mobs: Nautilus, and Zombie Nautilus

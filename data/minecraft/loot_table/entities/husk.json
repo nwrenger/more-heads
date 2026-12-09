@@ -18,5 +18,6 @@
         }
       ]
     }
-  ]
+  ],
+  "random_sequence": "minecraft:entities/husk"
 }
